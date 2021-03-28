@@ -18,9 +18,9 @@
 
    
 
-   Note that I can now delete the **Body** (this is an old field that should have been deleted anyway), **Body (markdown)** and **Slug** fields from my site, as all that gets pulled from the markdown files now. Awesome :)
+   Note that I can now delete the **Body** (this is an old field that should have been deleted anyway), **Body (markdown)** and **Slug** fields from my site, as all that will now be pulled from the markdown files. Awesome :)
 
-3. Next call the script from within your **head** tags, on the ExpressionEngine template you want to include the markdown files on:
+3. Next call the **zero-md.min.js** script, from within the **head** tags, on the ExpressionEngine template you want to use the markdown files:
 
    ```
    <head>
@@ -32,7 +32,7 @@
 
     
 
-4. And finally on the same template, we'll call Zero-MD. Add the path to the markdown files from step 1 and the field from step 2, like so:
+4. And finally on the same template, we'll call Zero-MD to pull in the content. Add the **path** to the markdown files from step 1, and the **field name** from step 2, like so:
 
    ```
    <zero-md src="/tests/zero-md-markdown-files/{markdown_filename}"></zero-md>
