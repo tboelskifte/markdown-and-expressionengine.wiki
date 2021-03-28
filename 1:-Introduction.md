@@ -26,7 +26,7 @@ After a lot of trial and error, I've found the following solution that works pre
 - We then create a field in ExpressionEngine, to hold the filename of the Markdown file. This way we associate each file with entries in ExpressionEngine.
 - And finally we'll use [Zero-MD](https://zerodevx.github.io/zero-md/) to pull the Markdown from the file into our ExpressionEngine Template, as normal HTML.
 
-As you can imagine, the whole thing came together when I discovered Zero-MD. This is a really cool project from Jason Lee (*zerodevx* on [GitHub](https://github.com/zerodevx)) that he describes as: 
+As you can imagine, the whole thing came together when I discovered Zero-MD. This is a really cool project from Jason Lee (*zerodevx* on [GitHub](https://github.com/zerodevx)) that he describes as a: 
 
 > Ridiculously simple zero-config markdown displayer
 
