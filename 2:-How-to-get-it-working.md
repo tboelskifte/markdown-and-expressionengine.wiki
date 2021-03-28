@@ -1,4 +1,4 @@
-1. First you create a directory on your server for the Markdown files. I created mine here:
+1. First we create a directory on the server for the Markdown files. I created mine here:
 
    ```
    /public_html/tests/zero-md-markdown-files/
@@ -10,9 +10,13 @@
    
    
 
-2. Then we create a text input field in ExpressionEngine, to hold the filename of the markdown file you want to show. I called my field **markdown_filename**.
+2. We then create a **text input** field in ExpressionEngine to hold the filename of the markdown file you want to show. I called my field **markdown_filename**.
+   
+   
 
    <img src="https://greycells.net/images/screenshots/guides/ee-all-fields2.png" width="600">
+
+   
 
    Note that I can now delete the **Body** (this is an old field that should have been deleted anyway), **Body (markdown)** and **Slug** fields from my site, as all that gets pulled from the markdown files now. Awesome :)
 
