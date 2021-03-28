@@ -36,6 +36,10 @@
 
 
 
+<img src="https://greycells.net/images/screenshots/guides/ee-code-example.png" width="800">
+
+
+
 And boom, the markdown will now be pulled from the server and shown as normal HTML on your ExpressionEngine site! It's all handled by creating entries in ExpressionEngine and just adding the filename you want to show.
 
 **And best of all**: Every time you make a change to a markdown file, it's reflected on the live site instantly!
