@@ -1,5 +1,3 @@
-## Introduction
-
 I asked the following [question](https://expressionengine.com/forums/topic/252997/import-markdown-files-as-entries-from-the-server) on the ExpressionEngine Forums a few months ago:
 
 > Hi all,
@@ -22,7 +20,7 @@ After a lot of trial and error, I've found the following solution that works pre
 
 
 
-#### What we'll do:
+## What we'll do:
 
 - First we'll create a directory on our server, where we'll place the Markdown files.
 - Then we'll create a field in ExpressionEngine to hold the filename (or path) of the Markdown file.
