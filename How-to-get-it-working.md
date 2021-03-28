@@ -1,5 +1,3 @@
-## How to get it working:
-
 1. First create a directory on your server for the Markdown files. I created mine here:
 
    ```
