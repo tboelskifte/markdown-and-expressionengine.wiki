@@ -7,7 +7,8 @@ What if there was a way I could have the markdown files on the server, and when 
 Well, after a lot of trial and error, I've found the following solution that works pretty well, after you set it up. You can read all about it, in this wiki!
 
 
-## What you'll need:
+#### What we'll do:
+
 - First we'll create a directory on our server, where we'll place the Markdown files.
 - Then we'll create a field in ExpressionEngine to hold the filename (or path) of the Markdown file.
 - And finally we'll use [Zero-MD](https://zerodevx.github.io/zero-md/) to pull the Markdown from the file into our ExpressionEngine Template, as normal HTML.
