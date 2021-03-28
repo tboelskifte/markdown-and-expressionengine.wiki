@@ -52,15 +52,23 @@ And boom, the markdown will now be pulled from the server and shown as normal HT
 
 ### Editing the Markdown files
 
-I use [Typora](https://typora.io) to edit my markdown, and it can't open files from FTP/SFTP/SSH or the like. So I just use my FTP-client [Transmit](https://panic.com/transmit/) to open the files, which in turn opens Typora, and I can edit the files and the site updates when I hit save from within Typora. 
+I use [Typora](https://typora.io) to edit my markdown, and it can't directly open files from FTP/SFTP/SSH or the like. So I just use [Transmit](https://panic.com/transmit/) to open the files over SFTP, which in turn opens Typora. I can then edit the files, and have the site update when I hit save from within Typora. 
 
-This works great, but I'm considering installing something like [Mountain Duck](https://mountainduck.io) that will show the server filesystem as a normal disk in macOS and Windows.
+This works great, but I'm considering installing something like [Mountain Duck](https://mountainduck.io) that will show the server filesystem as a normal disk in macOS and Windows. I think it uses FUSE to do this, so there are many other options like it. I've had issues with this sort of thing in the past, but perhaps I'll give it a second shot.
 
 However, the best way would still be a native ExpressionEngine add-on for this, see below...
 
 
 
+### Options and Possibilities
+
+If you take a look at the Links section below, it's clear that Zero-MD has many more possibilities, that I haven't had time to dig into yet. But that's next, and I will document what I find here on the wiki.
+
+If you find other and better ways of doing this, please do share! I'm not a big GitHub user, but I suppose there are ways others can comment on this project, and I'll make sure to enable them ASAP (if they're not already). Not an experienced GitHub user for sure, heh ;-)
+
+
+
 ### Future Improvements:
 
-- First of all, having this baked into ExpressionEngine, or as a native add-on, would be just sweet. Especially for those who are not comfortable with accessing servers or adding code to templates. An open-source GitHub project with EE devs creating such an add-on, would be a great gift to the ExpressionEngine community!
-- It would be cool to have the Markdown files in your Dropbox, and then have Zero-MD (or the add-on mentioned above) pull them from there. That way you would not have to open the markdown files via FTP/SFTP or similar to edit them, you would just work on your regular filesystem.
+- First of all, having this baked into ExpressionEngine, or as a native add-on, would be just sweet. Especially for those who are not comfortable setting things up as described above. An open-source GitHub project with EE devs creating such an add-on, would be a great gift to the ExpressionEngine community! And I'd love to help anyway I can.
+- It would be cool to have the Markdown files in your Dropbox, and then have Zero-MD (or the add-on mentioned above) pull them from there. That way you would not have to open the markdown files via FTP/SFTP or similar to edit them, you would just work on your regular filesystem. This would also avoid using something like Mountain Duck (see above) or FUSE, and having had issues with this sort of thing in the past, I'd be more comfortable with Dropbox.
