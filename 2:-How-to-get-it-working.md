@@ -6,7 +6,7 @@
 
 <img src="https://greycells.net/images/screenshots/guides/markdown-files-on-server2.png" width="400">
 
-   You will probably not want to have a **test** folder in there, but I was ... well, testing so :)
+   You will probably not want to have a **tests** folder in there, but I was ... well, testing so :)
    
    
 
