@@ -40,7 +40,7 @@
 
 
 
-<img src="https://greycells.net/images/screenshots/guides/ee-code-example.png" width="800">
+   <img src="https://greycells.net/images/screenshots/guides/ee-code-example.png" width="800">
 
 
 
