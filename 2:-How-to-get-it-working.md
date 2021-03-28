@@ -60,18 +60,23 @@ However, the best way would still be a native ExpressionEngine add-on for this, 
 
 
 
-### Options and Possibilities
+### What's next?
 
-If you take a look at the Links section below, it's clear that Zero-MD has many more possibilities, that I haven't had time to dig into yet. But that's next, and I will document what I find here on the wiki.
+If you take a look at the [Links](https://github.com/tboelskifte/markdown-and-expressionengine/wiki/3:-Links-&-Further-Info) section, it's clear that Zero-MD has many more possibilities, and I haven't had time to dig into those yet. But that's next, and I will document what I find — if it's useful — here on the wiki.
+
+For example there is a lot to do when it comes to CSS and styling the output from Zero-MD. But I had to do the same work when I copied the content from Typora to ExpressionEngine, so it can surely be done. Zero-MD has great and detailed documentation — take a look at the [links](https://github.com/tboelskifte/markdown-and-expressionengine/wiki/3:-Links-&-Further-Info) section for more info.
 
 If you find other and better ways of doing this, please do share! I'm not a big GitHub user, but I suppose there are ways others can comment on this project, and I'll make sure to enable them ASAP (if they're not already). Not an experienced GitHub user for sure, heh ;-)
 
 
 
-### Future Improvements:
+### Future improvements:
 
-- First of all, having this baked into ExpressionEngine, or as a native add-on, would be just sweet. Especially for those who are not comfortable setting things up as described above. An open-source GitHub project with EE devs creating such an add-on, would be a great gift to the ExpressionEngine community! And I'd love to help anyway I can.
+- First of all, having this baked into ExpressionEngine, or as a native add-on, would just be sweet. Especially for those who are not comfortable setting things up as shown above.
+- If it won't be part of ExpressionEngine, then an open-source GitHub project for such an add-on, would be a great gift to the ExpressionEngine community! And I'd love to help anyway I can.
 
 
 
-- It would be cool to have the Markdown files in your Dropbox, and then have Zero-MD (or the add-on mentioned above) pull them from there. That way you would not have to open the markdown files via FTP/SFTP or similar to edit them, you would just work on your regular filesystem. This would also avoid using something like Mountain Duck (see above) or FUSE, and having had issues with this sort of thing in the past, I'd be more comfortable with Dropbox.
+- It would be cool to have the Markdown files in your Dropbox, and then have Zero-MD (or the add-on mentioned above) pull them from there. That way you would not have to open the markdown files via FTP/SFTP or similar to edit them, you would just work on your regular filesystem. 
+  - This would also avoid using something like Mountain Duck (see above) or FUSE, and having had issues with this sort of thing in the past, I'd be more comfortable with Dropbox.
+  - And as an added bonus, even a free Dropbox account would be able to hold tons and tons of markdown files!
