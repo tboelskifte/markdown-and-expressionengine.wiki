@@ -1,3 +1,5 @@
+## Introduction
+
 I asked the following [question](https://expressionengine.com/forums/topic/252997/import-markdown-files-as-entries-from-the-server) on the ExpressionEngine Forums a few months ago:
 
 > Hi all,
@@ -19,8 +21,6 @@ In the following months I thought about this a lot, and since I'm a web-develope
 After a lot of trial and error, I've found the following solution that works pretty well, after you set it up. You can read all about it, [in the wiki here...](https://github.com/tboelskifte/markdown-and-expressionengine/wiki)
 
 
-
-### Introduction
 
 #### What we'll do:
 
