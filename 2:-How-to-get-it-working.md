@@ -4,7 +4,7 @@
    /public_html/tests/zero-md-markdown-files/
    ```
 
-![](https://greycells.net/images/screenshots/guides/markdown-files-on-server.png)
+![image](https://greycells.net/images/screenshots/guides/markdown-files-on-server.png = 250x)
 
    You will probably not want to have a **test** folder in there, but I was ... well, testing so :)
    
