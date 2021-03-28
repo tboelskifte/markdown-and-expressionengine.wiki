@@ -1,5 +1,3 @@
-# Introduction
-
 I'm writing a lot of ExpressionEngine related guides and content at the moment in Typora (a great markdown editor). This means I have to copy/paste the body text from Typora, into a new EE entry with a markdown formatted textarea field.
 
 This works great, but also means that any changes will have to be made in Typora first, and then copied over — even small typo-fixes and such.
