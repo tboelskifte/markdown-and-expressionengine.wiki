@@ -4,7 +4,11 @@
    /public_html/tests/zero-md-markdown-files/
    ```
 
-    
+   <img src="https://greycells.net/images/screenshots/guides/markdown-files-on-server.png" style="zoom:50%;border:solid grey 1px;" />
+
+   You will probably not want to have a **test** folder in there, but I was ... well, testing so :)
+   
+   
 
 2. Then create a text input field in ExpressionEngine, to hold the filename of the markdown file you want to show. I called my field **markdown_filename**.
    
@@ -18,7 +22,7 @@
    </head>
    ```
 
-   I chose to use the CDN version of the script, but you can also download it and host it yourself (see the links page).
+   I chose to use the CDN version of the script, but you can also download it and host it yourself (see the [links page](https://github.com/tboelskifte/markdown-and-expressionengine/wiki/3:-Links-&-Further-Info)).
 
     
 
@@ -36,7 +40,7 @@ And boom, the markdown will now be pulled from the server and shown as normal HT
 
 
 
-## Editing the Markdown files
+### Editing the Markdown files
 
 I use [Typora](https://typora.io) to edit my markdown, and it can't open files from FTP/SFTP/SSH or the like. So I just use my FTP-client [Transmit](https://panic.com/transmit/) to open the files, which in turn opens Typora, and I can edit the files and the site updates when I hit save from within Typora. 
 
@@ -46,7 +50,7 @@ However, the best way would still be a native ExpressionEngine add-on for this, 
 
 
 
-## Future Improvements:
+### Future Improvements:
 
 - First of all, having this baked into ExpressionEngine, or as a native add-on, would be just sweet. Especially for those who are not comfortable with accessing servers or adding code to templates. An open-source GitHub project with EE devs creating such an add-on, would be a great gift to the ExpressionEngine community!
 - It would be cool to have the Markdown files in your Dropbox, and then have Zero-MD (or the add-on mentioned above) pull them from there. That way you would not have to open the markdown files via FTP/SFTP or similar to edit them, you would just work on your regular filesystem.
