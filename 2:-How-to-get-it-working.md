@@ -1,18 +1,18 @@
-1. First create a directory on your server for the Markdown files. I created mine here:
+1. First you create a directory on your server for the Markdown files. I created mine here:
 
    ```
    /public_html/tests/zero-md-markdown-files/
    ```
 
-<img src="https://greycells.net/images/screenshots/guides/markdown-files-on-server3.png" width="600">
+   <img src="https://greycells.net/images/screenshots/guides/markdown-files-on-server3.png" width="600">
 
-   You will probably not want to have a **tests** folder in there, but I was ... well, testing so :)
+   You will probably not want to have a **test** folder in there, but I was ... well, testing so :)
    
    
 
-2. Then create a text input field in ExpressionEngine, to hold the filename of the markdown file you want to show. I called my field **markdown_filename**.
-   
-   
+2. Then we create a text input field in ExpressionEngine, to hold the filename of the markdown file you want to show. I called my field **markdown_filename**.
+
+   <img src="https://greycells.net/images/screenshots/guides/ee-all-fields2.png" width="600">
 
 3. Next call the script from within your **head** tags, on the ExpressionEngine template you want to include the markdown files on:
 
