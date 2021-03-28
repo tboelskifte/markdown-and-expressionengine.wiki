@@ -28,6 +28,6 @@ After a lot of trial and error, I've found the following solution that works pre
 
 As you can imagine, the whole thing came together when I discovered Zero-MD. This is a really cool project from Jason Lee (*zerodevx* on [GitHub](https://github.com/zerodevx)) that he describes as a: 
 
-> Ridiculously simple zero-config markdown displayer
+> ridiculously simple zero-config markdown displayer
 
 Click on [**How to get it working**](https://github.com/tboelskifte/markdown-and-expressionengine/wiki/2:-How-to-get-it-working) in the sidebar to get started.
