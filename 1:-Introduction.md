@@ -1,5 +1,3 @@
-## Introduction
-
 I asked the following [question](https://expressionengine.com/forums/topic/252997/import-markdown-files-as-entries-from-the-server) on the ExpressionEngine Forums a few months ago:
 
 > Hi all,
