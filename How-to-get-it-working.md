@@ -12,15 +12,15 @@
    
    
 
-Next call the script from within your **head** tags, on the ExpressionEngine template you want to include the markdown files on:
+3. Next call the script from within your **head** tags, on the ExpressionEngine template you want to include the markdown files on:
 
-```
-<head>
-  <script type="module" src="https://cdn.jsdelivr.net/gh/zerodevx/zero-md@2/dist/zero-md.min.js"></script>
-</head>
-```
+   ```
+   <head>
+     <script type="module" src="https://cdn.jsdelivr.net/gh/zerodevx/zero-md@2/dist/zero-md.min.js"></script>
+   </head>
+   ```
 
-I chose to use the CDN version of the script, but you can also download it and host it yourself (see the links page).
+   I chose to use the CDN version of the script, but you can also download it and host it yourself (see the links page).
 
     
 
@@ -29,6 +29,7 @@ I chose to use the CDN version of the script, but you can also download it and h
    ```
    <zero-md src="/tests/zero-md-markdown-files/{markdown_filename}"></zero-md>
    ```
+
 
 
 And boom, you should now be able to pull the markdown from the server and show it as normal HTML on your ExpressionEngine site! It's all handled by creating entries in ExpressionEngine and just adding the filename you want to show.
@@ -44,6 +45,7 @@ I use [Typora](https://typora.io) to edit my markdown, and it can't open files f
 This works great, but I'm considering installing something like [Mountain Duck](https://mountainduck.io) that will show the server filesystem as a normal disk in macOS and Windows.
 
 However, the best way would still be a native ExpressionEngine add-on for this, see below...
+
 
 
 #### Future Improvements:
