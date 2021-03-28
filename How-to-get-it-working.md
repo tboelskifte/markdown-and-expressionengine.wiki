@@ -12,15 +12,15 @@
    
    
 
-3. Next call the script from within your **head** tags, on the ExpressionEngine template you want to include the markdown files on:
+Next call the script from within your **head** tags, on the ExpressionEngine template you want to include the markdown files on:
 
-   ```
-   <head>
-     <script type="module" src="https://cdn.jsdelivr.net/gh/zerodevx/zero-md@2/dist/zero-md.min.js"></script>
-   </head>
-   ```
+```
+<head>
+  <script type="module" src="https://cdn.jsdelivr.net/gh/zerodevx/zero-md@2/dist/zero-md.min.js"></script>
+</head>
+```
 
-   I chose to use the CDN version of the script, but you can also download it and host it yourself.
+I chose to use the CDN version of the script, but you can also download it and host it yourself (see the links page).
 
     
 
