@@ -22,7 +22,7 @@ After a lot of trial and error, I've found the following solution that works pre
 
 ## What we'll do:
 
-- First we'll create a directory on our server, where we'll place the Markdown files.
+- We first create a directory on our server, to hold the Markdown files. We can then open them from there, in our markdown editor, and edit them all we want. When we save, the changes will be reflected on our site immediately. 
 - Then we'll create a field in ExpressionEngine to hold the filename (or path) of the Markdown file.
 - And finally we'll use [Zero-MD](https://zerodevx.github.io/zero-md/) to pull the Markdown from the file into our ExpressionEngine Template, as normal HTML.
 
@@ -30,4 +30,4 @@ As you can imagine, the whole thing came together when I discovered Zero-MD. Thi
 
 > Ridiculously simple zero-config markdown displayer
 
-Click on [**How to get it working**](https://github.com/tboelskifte/markdown-and-expressionengine/wiki/2:-How-to-get-it-working) in the sidebar, to get started.
+Click on [**How to get it working**](https://github.com/tboelskifte/markdown-and-expressionengine/wiki/2:-How-to-get-it-working) in the sidebar to get started.
