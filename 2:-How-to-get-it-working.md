@@ -4,7 +4,7 @@
    /public_html/tests/zero-md-markdown-files/
    ```
 
-<img src="https://greycells.net/images/screenshots/guides/markdown-files-on-server.png" width="400" style="border-style: 1px black;">
+<img src="https://greycells.net/images/screenshots/guides/markdown-files-on-server.png" width="400" style="border: 1px black;">
 
    You will probably not want to have a **test** folder in there, but I was ... well, testing so :)
    
