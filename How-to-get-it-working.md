@@ -51,4 +51,4 @@ However, the best way would still be a native ExpressionEngine add-on for this, 
 ## Future Improvements:
 
 - First of all, a native ExpressionEngine add-on would be just sweet. Especially for those who are not comfortable with accessing servers or adding code to templates. An open-source GitHub project with EE devs creating such an add-on, would be a great gift to the ExpressionEngine community!
-- It would be cool to have the Markdown files in your Dropbox, and then have Zero-MD (or the add-on mentioned above) pull them from there. The way you would not have to open the markdown files via FTP/SFTP or similar to edit them, you would just work on your regular filesystem.
+- It would be cool to have the Markdown files in your Dropbox, and then have Zero-MD (or the add-on mentioned above) pull them from there. That way you would not have to open the markdown files via FTP/SFTP or similar to edit them, you would just work on your regular filesystem.
