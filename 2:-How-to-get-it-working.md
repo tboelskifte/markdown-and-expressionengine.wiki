@@ -14,7 +14,7 @@
 
    <img src="https://greycells.net/images/screenshots/guides/ee-all-fields2.png" width="600">
 
-   Note that I can now delete the **Body**, **Body (markdown)** and **Slug** fields from my site, as all that gets pulled from the markdown files now. Awesome :)
+   Note that I can now delete the **Body** (this is an old field that should have been deleted anyway), **Body (markdown)** and **Slug** fields from my site, as all that gets pulled from the markdown files now. Awesome :)
 
 3. Next call the script from within your **head** tags, on the ExpressionEngine template you want to include the markdown files on:
 
