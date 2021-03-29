@@ -76,7 +76,6 @@ If you find other and better ways of doing this, please do share! I'm not a big 
 
 - First of all, having this baked into ExpressionEngine would just be sweet. Especially for those who are not comfortable setting things up as shown above.
 - If it won't be part of ExpressionEngine, then an open-source GitHub project for an add-on would be a great gift to the ExpressionEngine community! And I'd love to help anyway I can.
-
 - It would be cool to have the Markdown files in your Dropbox, and then have them pulled from there by EE or an add-on. That way you would not have to open the markdown files via FTP/SFTP or similar to edit them, you would just work on your regular filesystem. 
-  - This would also avoid using something like Mountain Duck (see above) or FUSE, and having had issues with this sort of thing in the past, I'd be more comfortable with Dropbox.
+  - This would also avoid using something like Mountain Duck or FUSE, and having had issues with this sort of thing in the past, I'd be more comfortable with Dropbox.
   - And as an added bonus, even a free Dropbox account would be able to hold tons and tons of markdown files!
