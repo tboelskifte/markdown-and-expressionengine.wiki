@@ -64,9 +64,9 @@ However, the best way would still be a native ExpressionEngine add-on for this, 
 
 ### What's next?
 
-If you take a look at the [links](https://github.com/tboelskifte/markdown-and-expressionengine/wiki/3:-Links-&-Further-Info) section, it's clear that Zero-MD has many more possibilities, and I haven't had time to dig into those yet. But that's next, and I will document what I find — if it's useful — here on the wiki.
+Zero-MD has many more possibilities, and I haven't had time to dig into those yet. But that's next, and I will document what I find — if it's useful — here on the wiki. Zero-MD has great and detailed documentation — see the [links](https://github.com/tboelskifte/markdown-and-expressionengine/wiki/3:-Links-&-Further-Info) section.
 
-For example, there is some work to do, when it comes to CSS and styling the output from Zero-MD. But I had to do the same work back when I copied the content from Typora to a markdown-field in ExpressionEngine, so it can surely be done. Zero-MD has great and detailed documentation — more info in the [links](https://github.com/tboelskifte/markdown-and-expressionengine/wiki/3:-Links-&-Further-Info) section.
+For example, there is some work to do, when it comes to CSS and styling the output from Zero-MD. But I had to do the same work back when I copied the content from Typora to a markdown-field in ExpressionEngine, so that's no problem.
 
 If you have comments, or have found other and better ways of doing this, please do share here and on the GitHub [Discussions](https://github.com/tboelskifte/markdown-and-expressionengine/discussions) page.
 
