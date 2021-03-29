@@ -54,7 +54,7 @@ By having the markdown files associated with entries, everything you can normall
 
 ### Editing the Markdown files
 
-I use [Typora](https://typora.io) to edit my markdown, and it can't directly open files from FTP/SFTP/SSH or the like. So I just use [Transmit](https://panic.com/transmit/) to open the files over SFTP, which in turn opens Typora. I can then edit the files, and have the site update when I hit save from within Typora. 
+I use [Typora](https://typora.io) on macOS to edit my markdown, however this can't directly open files from FTP/SFTP/SSH or the like. So I just use [Transmit](https://panic.com/transmit/) to open the files over SFTP, which in turn opens Typora. I can then edit the files, and have the site update when I hit save from within Typora. 
 
 This works great, but I'm considering installing something like [Mountain Duck](https://mountainduck.io) that will show the server filesystem as a normal disk in macOS and Windows. I think it uses FUSE to do this, so there are many other options like it. I've had issues with this sort of thing in the past, but perhaps I'll give it a second shot.
 
