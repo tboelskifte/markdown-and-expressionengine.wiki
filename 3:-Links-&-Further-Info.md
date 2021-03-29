@@ -2,6 +2,6 @@
 - Zero-MD Overview: [Overview (zerodevx.github.io)](https://zerodevx.github.io/zero-md/)
 - Zero-MD Github Repo: [GitHub - zerodevx/zero-md: Ridiculously simple zero-config markdown displayer](https://github.com/zerodevx/zero-md)
 - Basic Usage: https://zerodevx.github.io/zero-md/basic-usage/
-- Advanced Usage: [Advanced Usage (zerodevx.github.io)](https://zerodevx.github.io/zero-md/advanced-usage/)
-- Attributes And Helpers: [Attributes And Helpers (zerodevx.github.io)](https://zerodevx.github.io/zero-md/attributes-and-helpers/)
-- Configuration: [Configuration (zerodevx.github.io)](https://zerodevx.github.io/zero-md/configuration/)
+- Advanced Usage: https://zerodevx.github.io/zero-md/advanced-usage/
+- Attributes And Helpers: https://zerodevx.github.io/zero-md/attributes-and-helpers/
+- Configuration: https://zerodevx.github.io/zero-md/configuration/
