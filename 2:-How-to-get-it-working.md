@@ -68,7 +68,7 @@ If you take a look at the [links](https://github.com/tboelskifte/markdown-and-ex
 
 For example, there is a lot to do when it comes to CSS and styling the output from Zero-MD. But I had to do the same work back when I copied the content from Typora to a markdown-field in ExpressionEngine, so it can surely be done. Zero-MD has great and detailed documentation — more info in the [links](https://github.com/tboelskifte/markdown-and-expressionengine/wiki/3:-Links-&-Further-Info) section.
 
-If you find other and better ways of doing this, please do share! I'm not a big GitHub user, but I suppose there are ways others can comment on this project, and I'll make sure to enable them ASAP (if they're not already). Not an experienced GitHub user for sure, heh ;-)
+If you have comments, or have found other and better ways of doing this, please do share here and on the GitHub [Discussions](https://github.com/tboelskifte/markdown-and-expressionengine/discussions) page.
 
 
 
