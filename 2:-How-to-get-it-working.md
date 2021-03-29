@@ -44,7 +44,9 @@
 
 
 
-And boom, the markdown will now be pulled from the server and shown as normal HTML on your ExpressionEngine site! It's all handled by creating entries in ExpressionEngine and just adding the filename you want to show.
+And boom, the markdown will now be pulled from the server and shown as normal HTML on your ExpressionEngine site! It's all handled by creating entries in ExpressionEngine, and just adding the filename you want to show, to those entries.
+
+By having the markdown files associated with entries, everything you can normally do with channel entries, is still available to you.
 
 **And best of all**: Every time you make a change to a markdown file, it's reflected on the live site instantly!
 
