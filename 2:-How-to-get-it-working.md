@@ -28,7 +28,7 @@
    </head>
    ```
 
-   I chose to use the CDN version of the script, but you can also download it and host it yourself (see the [links page](https://github.com/tboelskifte/markdown-and-expressionengine/wiki/3:-Links-&-Further-Info)).
+   I chose to use the CDN version of the script, but you can also download it and host it yourself (see the [links page](https://github.com/tboelskifte/markdown-and-expressionengine/wiki/3:-Links-&-Further-Info) for further info on Zero-MD).
 
     
 
