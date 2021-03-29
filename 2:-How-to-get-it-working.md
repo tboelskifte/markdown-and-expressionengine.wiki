@@ -6,7 +6,7 @@
 
    <img src="https://greycells.net/images/screenshots/guides/markdown-files-on-server3.png" width="600">
 
-   You will probably not want to have a **test** folder in there, but I was ... well, testing so :)
+   You will probably not want to have a **test** folder in there, but I was ... well, testing, so :)
    
    
 
@@ -20,7 +20,7 @@
 
    Note that I can now delete the **Body** (this is an old field that should have been deleted anyway), **Body (markdown)** and **Slug** fields from my site, as all that will now be pulled from the markdown files. Awesome :)
 
-3. Next call the **zero-md.min.js** script, from within the **head** tags, on the ExpressionEngine template you want to use the markdown files:
+3. Next call the **zero-md.min.js** script from within the **head** tags, on the ExpressionEngine template you want to use the markdown files:
 
    ```
    <head>
