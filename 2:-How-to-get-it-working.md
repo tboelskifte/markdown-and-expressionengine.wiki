@@ -20,7 +20,7 @@
 
    Note that I can now delete the **Body** (this is an old field that should have been deleted anyway), **Body (markdown)** and **Slug** fields from my site, as all that will now be pulled from the markdown files. Awesome :)
 
-3. Next call the **zero-md.min.js** script from within the **head** tags, on the ExpressionEngine template you want to use the markdown files:
+3. Next call the **zero-md.min.js** script from within the **head** tags, on the ExpressionEngine template that you want to use the markdown files with:
 
    ```
    <head>
