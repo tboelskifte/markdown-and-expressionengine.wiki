@@ -30,4 +30,4 @@ As you can imagine, the whole thing came together when I discovered Zero-MD. Thi
 
 > ridiculously simple zero-config markdown displayer
 
-Click on [**How to get it working**](https://github.com/tboelskifte/markdown-and-expressionengine/wiki/2:-How-to-get-it-working) in the sidebar to get started.
+Click [**here**](https://github.com/tboelskifte/markdown-and-expressionengine/wiki/2:-How-to-get-it-working) or on "How to get it working" in the sidebar to get started.
